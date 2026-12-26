@@ -1,0 +1,5 @@
+A.B.I. sample artifact (benign)
+================================
+This is a harmless text file used to demonstrate static artifact triage.
+It contains no executable content and no embedded URLs.
+Generated for local demo use only.
